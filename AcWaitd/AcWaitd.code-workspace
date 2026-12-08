@@ -1,6 +1,18 @@
 {
 	"folders": [
         {
+            "name": "Binary Indexed Tree",
+            "path": "Binary Indexed Tree"
+        },
+        {
+            "name": "Codeforces Round 1139 (Div. 2)",
+            "path": "Contest/Codeforces Round 1139 (Div. 2)"
+        },
+        {
+            "name": "牛客小白月赛141",
+            "path": "Contest/牛客小白月赛141"
+        },
+        {
             "name": "Codeforces Round 1138 (Div. 3)",
             "path": "Contest/Codeforces Round 1138 (Div. 3)"
         },
@@ -119,10 +131,6 @@
         {
             "name": "ABC",
             "path": "ABC"
-        },
-        {
-            "name": "Binary Indexed Tree",
-            "path": "Binary Indexed Tree"
         },
         {
             "name": "牛客挑战赛92",

@@ -1,0 +1,15 @@
+$ clang --target=aarch64-linux-gnu -O2 -ffreestanding -fno-builtin -c neon_matrix.c -o neon_matrix.o
+$ clang --target=aarch64-linux-gnu -c matrix_neon.s -o matrix_neon.o
+$ llvm-ar rcs libneonmatrix.a neon_matrix.o matrix_neon.o
+$ llvm-ar t libneonmatrix.a
+neon_matrix.o
+matrix_neon.o
+$ ld.lld -m aarch64elf runner.o test_matrix.o libneonmatrix.a -o test_matrix.elf
+$ python emulate.py test_matrix.elf  (Unicorn AArch64)
+PASS 4x4 * 4x4 (16 values)
+PASS 8x12 * 12x16 (128 values)
+PASS 12x16 * 16x8 (96 values)
+PASS zero matrix (64 values)
+PASS invalid size, zero, null and overflow
+PASS all checks
+Process exit status: 0
