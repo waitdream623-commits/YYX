@@ -1,6 +1,10 @@
 {
 	"folders": [
         {
+            "name": "Thinking",
+            "path": "Thinking"
+        },
+        {
             "name": "Binary Indexed Tree",
             "path": "Binary Indexed Tree"
         },
@@ -19,10 +23,6 @@
         {
             "name": "牛客练习赛160",
             "path": "Contest/牛客练习赛160"
-        },
-        {
-            "name": "Thinking",
-            "path": "Thinking"
         },
         {
             "name": "AGC",
