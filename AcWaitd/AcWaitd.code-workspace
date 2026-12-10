@@ -1,6 +1,18 @@
 {
 	"folders": [
         {
+            "name": "Network Flow",
+            "path": "Graph_Theory/Network_Flow"
+        },
+        {
+            "name": "All-Pairs Shortest Paths",
+            "path": "Graph_Theory/multi-Source_Shortest_Path"
+        },
+        {
+            "name": "Graph Reachability",
+            "path": "Graph_Theory/Graph_Reachability"
+        },
+        {
             "name": "Thinking",
             "path": "Thinking"
         },
@@ -107,10 +119,6 @@
         {
             "name": "single_source_shortest",
             "path": "Graph_Theory/single_source_shortest"
-        },
-        {
-            "name": "multi-Source_Shortest_Path",
-            "path": "Graph_Theory/multi-Source_Shortest_Path"
         },
         {
             "name": "search_advanced",
