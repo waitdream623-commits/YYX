@@ -1839,6 +1839,7 @@ $$
 - Nim 类：[P1247 取火柴游戏](../AcWaitd/Game_Theory/nim_game/P_1247_取火柴游戏.cpp)｜[P10507 Georgia and Bob](../AcWaitd/Game_Theory/nim_game/P_10507_Georgia_and_Bob.cpp)｜[lyw 的石子游戏](../AcWaitd/Game_Theory/nim_game/lyw的石子游戏.cpp)｜[取石子游戏 2](../AcWaitd/Game_Theory/nim_game/取石子游戏_2.cpp)
 - 巴什博弈：[P4018 Roy October 之取石子](../AcWaitd/Game_Theory/bash_game/P_4018_Roy_October之取石子.cpp)｜[P4860 Roy October 之取石子 II](../AcWaitd/Game_Theory/bash_game/P_4860_Roy_October之取石子II.cpp)｜[取石子游戏 1](../AcWaitd/Game_Theory/bash_game/取石子游戏_1.cpp)｜[两堆石头的巴什博弈](../AcWaitd/Game_Theory/sg_function/两堆石头的巴什博弈.cpp)
 - SG 函数 / Mex：[P10501 Cutting Game](../AcWaitd/Game_Theory/sg_function/P_10501_Cutting_Game.cpp)｜[移棋子游戏](../AcWaitd/Game_Theory/sg_function/移棋子游戏.cpp)｜[取石子游戏](../AcWaitd/Game_Theory/sg_function/取石子游戏.cpp)｜[1025 除数博弈](../AcWaitd/Game_Theory/sg_function/1025. 除数博弈.cpp)
+- **牛客 145169 C · 两端移石子**。一堆必败，两堆可直接合并获胜。三堆及以上时，两端等大是必败态。两端不等时，从较大端向内移动差值，留下两端相等的局面。两端等大时，移动一部分会让操作端变小，移空一端会让新端点变大，若只剩两堆则对手直接获胜。三堆及以上的局面中，每步都会减少堆数或两端石子和，所以维持等大的策略最终能赢。只需读入并比较首尾，时间 `O(n)`、额外空间 `O(1)`。[题目链接](https://ac.nowcoder.com/acm/contest/145169/C)
 
 # 字符串
 

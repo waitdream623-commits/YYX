@@ -16,8 +16,6 @@ int INF=0x3f3f3f3f;
 #define rc p<<1|1
 #define lowbit(x) (x&-x)
 const int N = 1e6 + 10;
-vector<int>graph[N];//
-vector<int>edge;
 //链式前向星存图
 int head[210];//存放节点
 int ne[10010];//边

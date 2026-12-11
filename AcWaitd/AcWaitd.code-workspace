@@ -1,6 +1,10 @@
 {
 	"folders": [
         {
+            "name": "牛客练习赛161",
+            "path": "Contest/牛客练习赛161"
+        },
+        {
             "name": "Network Flow",
             "path": "Graph_Theory/Network_Flow"
         },
