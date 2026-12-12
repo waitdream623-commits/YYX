@@ -1,12 +1,16 @@
 {
 	"folders": [
         {
-            "name": "牛客练习赛161",
-            "path": "Contest/牛客练习赛161"
-        },
-        {
             "name": "Network Flow",
             "path": "Graph_Theory/Network_Flow"
+        },
+        {
+            "name": "Codeforces Round 1140 (Div. 3)",
+            "path": "Contest/Codeforces Round 1140 (Div. 3)"
+        },
+        {
+            "name": "牛客练习赛161",
+            "path": "Contest/牛客练习赛161"
         },
         {
             "name": "All-Pairs Shortest Paths",
