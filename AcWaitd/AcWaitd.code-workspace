@@ -1,6 +1,14 @@
 {
 	"folders": [
         {
+            "name": "Thinking",
+            "path": "Thinking"
+        },
+        {
+            "name": "牛客周赛 Round 174",
+            "path": "Contest/牛客周赛 Round 174"
+        },
+        {
             "name": "Network Flow",
             "path": "Graph_Theory/Network_Flow"
         },
@@ -19,10 +27,6 @@
         {
             "name": "Graph Reachability",
             "path": "Graph_Theory/Graph_Reachability"
-        },
-        {
-            "name": "Thinking",
-            "path": "Thinking"
         },
         {
             "name": "Binary Indexed Tree",
