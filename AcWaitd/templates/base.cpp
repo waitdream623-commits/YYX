@@ -7,6 +7,7 @@ struct __X {
 } dout;
 #define debug(x)
 #endif
+#define int long long
 typedef long long ll;
 typedef unsigned long long ull;
 typedef pair<int,int>PII;
@@ -16,11 +17,12 @@ int INF=0x3f3f3f3f;
 #define rc p<<1|1
 #define lowbit(x) (x&-x)
 const int N = 1e6 + 10;
+int a[N];
 void wait()
 {
     
 }
-int main() {
+signed main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 

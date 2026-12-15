@@ -1,4 +1,8 @@
-# 贪心与 DP 混练 100 题
+# 贪心与 DP · 混练 100 题与构造专项
+
+> 标有「同题」的条目点击后在[总表](../题单.md#跨题单重复题)统一勾选，其他题目在本页记录。
+
+[题单总览](../题单.md) · [跳到贪心与构造](#贪心与构造)
 
 [返回学习总入口](../README.md)
 
@@ -17,13 +21,13 @@
 - [ ] 01. [2033D · Kousuke's Assignment](https://vjudge.net/problem/CodeForces-2033D) · 1300 · [CF](https://codeforces.com/problemset/problem/2033/D)
 - [ ] 02. [189A · Cut Ribbon](https://vjudge.net/problem/CodeForces-189A) · 1300 · [CF](https://codeforces.com/problemset/problem/189/A)
 - [ ] 03. [1005D · Polycarp and Div 3](https://vjudge.net/problem/CodeForces-1005D) · 1500 · [CF](https://codeforces.com/problemset/problem/1005/D)
-- [ ] 04. [2060E · Graph Composition](https://vjudge.net/problem/CodeForces-2060E) · 1500 · [CF](https://codeforces.com/problemset/problem/2060/E)
+- [同题](../题单.md#q-cf2060e) 04. [2060E · Graph Composition](https://vjudge.net/problem/CodeForces-2060E) · 1500 · [CF](https://codeforces.com/problemset/problem/2060/E)
 - [ ] 05. [455A · Boredom](https://vjudge.net/problem/CodeForces-455A) · 1500 · [CF](https://codeforces.com/problemset/problem/455/A)
 - [ ] 06. [545C · Woodcutters](https://vjudge.net/problem/CodeForces-545C) · 1500 · [CF](https://codeforces.com/problemset/problem/545/C)
 - [ ] 07. [1900C · Anji's Binary Tree](https://vjudge.net/problem/CodeForces-1900C) · 1300 · [CF](https://codeforces.com/problemset/problem/1900/C)
 - [ ] 08. [1389C · Good String](https://vjudge.net/problem/CodeForces-1389C) · 1500 · [CF](https://codeforces.com/problemset/problem/1389/C)
 - [ ] 09. [1551C · Interesting Story](https://vjudge.net/problem/CodeForces-1551C) · 1500 · [CF](https://codeforces.com/problemset/problem/1551/C)
-- [ ] 10. [1195C · Basketball Exercise](https://vjudge.net/problem/CodeForces-1195C) · 1400 · [CF](https://codeforces.com/problemset/problem/1195/C)
+- [同题](../题单.md#q-cf1195c) 10. [1195C · Basketball Exercise](https://vjudge.net/problem/CodeForces-1195C) · 1400 · [CF](https://codeforces.com/problemset/problem/1195/C)
 - [ ] 11. [2037D · Sharky Surfing](https://vjudge.net/problem/CodeForces-2037D) · 1300 · [CF](https://codeforces.com/problemset/problem/2037/D)
 - [ ] 12. [1426D · Non-zero Segments](https://vjudge.net/problem/CodeForces-1426D) · 1500 · [CF](https://codeforces.com/problemset/problem/1426/D)
 - [ ] 13. [987C · Three displays](https://vjudge.net/problem/CodeForces-987C) · 1400 · [CF](https://codeforces.com/problemset/problem/987/C)
@@ -32,11 +36,11 @@
 - [ ] 16. [2114E · Kirei Attacks the Estate](https://vjudge.net/problem/CodeForces-2114E) · 1400 · [CF](https://codeforces.com/problemset/problem/2114/E)
 - [ ] 17. [1997D · Maximize the Root](https://vjudge.net/problem/CodeForces-1997D) · 1500 · [CF](https://codeforces.com/problemset/problem/1997/D)
 - [ ] 18. [1706C · Qpwoeirut And The City](https://vjudge.net/problem/CodeForces-1706C) · 1400 · [CF](https://codeforces.com/problemset/problem/1706/C)
-- [ ] 19. [884C · Bertown Subway](https://vjudge.net/problem/CodeForces-884C) · 1500 · [CF](https://codeforces.com/problemset/problem/884/C)
-- [ ] 20. [1879C · Make it Alternating](https://vjudge.net/problem/CodeForces-1879C) · 1300 · [CF](https://codeforces.com/problemset/problem/1879/C)
-- [ ] 21. [2086C · Disappearing Permutation](https://vjudge.net/problem/CodeForces-2086C) · 1300 · [CF](https://codeforces.com/problemset/problem/2086/C)
+- [同题](../题单.md#q-cf884c) 19. [884C · Bertown Subway](https://vjudge.net/problem/CodeForces-884C) · 1500 · [CF](https://codeforces.com/problemset/problem/884/C)
+- [同题](../题单.md#q-cf1879c) 20. [1879C · Make it Alternating](https://vjudge.net/problem/CodeForces-1879C) · 1300 · [CF](https://codeforces.com/problemset/problem/1879/C)
+- [同题](../题单.md#q-cf2086c) 21. [2086C · Disappearing Permutation](https://vjudge.net/problem/CodeForces-2086C) · 1300 · [CF](https://codeforces.com/problemset/problem/2086/C)
 - [ ] 22. [698A · Vacations](https://vjudge.net/problem/CodeForces-698A) · 1400 · [CF](https://codeforces.com/problemset/problem/698/A)
-- [ ] 23. [997A · Convert to Ones](https://vjudge.net/problem/CodeForces-997A) · 1500 · [CF](https://codeforces.com/problemset/problem/997/A)
+- [同题](../题单.md#q-cf997a) 23. [997A · Convert to Ones](https://vjudge.net/problem/CodeForces-997A) · 1500 · [CF](https://codeforces.com/problemset/problem/997/A)
 - [ ] 24. [1461B · Find the Spruce](https://vjudge.net/problem/CodeForces-1461B) · 1400 · [CF](https://codeforces.com/problemset/problem/1461/B)
 - [ ] 25. [1579D · Productive Meeting](https://vjudge.net/problem/CodeForces-1579D) · 1400 · [CF](https://codeforces.com/problemset/problem/1579/D)
 
@@ -47,14 +51,14 @@
 - [ ] 28. [1513C · Add One](https://vjudge.net/problem/CodeForces-1513C) · 1600 · [CF](https://codeforces.com/problemset/problem/1513/C)
 - [ ] 29. [1665C · Tree Infection](https://vjudge.net/problem/CodeForces-1665C) · 1600 · [CF](https://codeforces.com/problemset/problem/1665/C)
 - [ ] 30. [1324E · Sleeping Schedule](https://vjudge.net/problem/CodeForces-1324E) · 1700 · [CF](https://codeforces.com/problemset/problem/1324/E)
-- [ ] 31. [946D · Timetable](https://vjudge.net/problem/CodeForces-946D) · 1800 · [CF](https://codeforces.com/problemset/problem/946/D)
+- [同题](../题单.md#q-cf946d) 31. [946D · Timetable](https://vjudge.net/problem/CodeForces-946D) · 1800 · [CF](https://codeforces.com/problemset/problem/946/D)
 - [ ] 32. [467C · George and Job](https://vjudge.net/problem/CodeForces-467C) · 1700 · [CF](https://codeforces.com/problemset/problem/467/C)
-- [ ] 33. [794C · Naming Company](https://vjudge.net/problem/CodeForces-794C) · 1800 · [CF](https://codeforces.com/problemset/problem/794/C)
-- [ ] 34. [922D · Robot Vacuum Cleaner](https://vjudge.net/problem/CodeForces-922D) · 1800 · [CF](https://codeforces.com/problemset/problem/922/D)
+- [同题](../题单.md#q-cf794c) 33. [794C · Naming Company](https://vjudge.net/problem/CodeForces-794C) · 1800 · [CF](https://codeforces.com/problemset/problem/794/C)
+- [同题](../题单.md#q-cf922d) 34. [922D · Robot Vacuum Cleaner](https://vjudge.net/problem/CodeForces-922D) · 1800 · [CF](https://codeforces.com/problemset/problem/922/D)
 - [ ] 35. [711C · Coloring Trees](https://vjudge.net/problem/CodeForces-711C) · 1700 · [CF](https://codeforces.com/problemset/problem/711/C)
 - [ ] 36. [1714D · Color with Occurrences](https://vjudge.net/problem/CodeForces-1714D) · 1600 · [CF](https://codeforces.com/problemset/problem/1714/D)
 - [ ] 37. [1249E · By Elevator or Stairs?](https://vjudge.net/problem/CodeForces-1249E) · 1700 · [CF](https://codeforces.com/problemset/problem/1249/E)
-- [ ] 38. [1462F · The Treasure of The Segments](https://vjudge.net/problem/CodeForces-1462F) · 1800 · [CF](https://codeforces.com/problemset/problem/1462/F)
+- [同题](../题单.md#q-cf1462f) 38. [1462F · The Treasure of The Segments](https://vjudge.net/problem/CodeForces-1462F) · 1800 · [CF](https://codeforces.com/problemset/problem/1462/F)
 - [ ] 39. [2063C · Remove Exactly Two](https://vjudge.net/problem/CodeForces-2063C) · 1600 · [CF](https://codeforces.com/problemset/problem/2063/C)
 - [ ] 40. [706C · Hard problem](https://vjudge.net/problem/CodeForces-706C) · 1600 · [CF](https://codeforces.com/problemset/problem/706/C)
 - [ ] 41. [1946C · Tree Cutting](https://vjudge.net/problem/CodeForces-1946C) · 1600 · [CF](https://codeforces.com/problemset/problem/1946/C)
@@ -62,64 +66,64 @@
 - [ ] 43. [2042C · Competitive Fishing](https://vjudge.net/problem/CodeForces-2042C) · 1800 · [CF](https://codeforces.com/problemset/problem/2042/C)
 - [ ] 44. [1619E · MEX and Increments](https://vjudge.net/problem/CodeForces-1619E) · 1700 · [CF](https://codeforces.com/problemset/problem/1619/E)
 - [ ] 45. [909C · Python Indentation](https://vjudge.net/problem/CodeForces-909C) · 1800 · [CF](https://codeforces.com/problemset/problem/909/C)
-- [ ] 46. [2061D · Kevin and Numbers](https://vjudge.net/problem/CodeForces-2061D) · 1600 · [CF](https://codeforces.com/problemset/problem/2061/D)
+- [同题](../题单.md#q-cf2061d) 46. [2061D · Kevin and Numbers](https://vjudge.net/problem/CodeForces-2061D) · 1600 · [CF](https://codeforces.com/problemset/problem/2061/D)
 - [ ] 47. [1783C · Yet Another Tournament](https://vjudge.net/problem/CodeForces-1783C) · 1700 · [CF](https://codeforces.com/problemset/problem/1783/C)
-- [ ] 48. [1582F1 · Korney Korneevich and XOR (easy version)](https://vjudge.net/problem/CodeForces-1582F1) · 1800 · [CF](https://codeforces.com/problemset/problem/1582/F1)
-- [ ] 49. [1579E2 · Array Optimization by Deque](https://vjudge.net/problem/CodeForces-1579E2) · 1700 · [CF](https://codeforces.com/problemset/problem/1579/E2)
+- [同题](../题单.md#q-cf1582f1) 48. [1582F1 · Korney Korneevich and XOR (easy version)](https://vjudge.net/problem/CodeForces-1582F1) · 1800 · [CF](https://codeforces.com/problemset/problem/1582/F1)
+- [同题](../题单.md#q-cf1579e2) 49. [1579E2 · Array Optimization by Deque](https://vjudge.net/problem/CodeForces-1579E2) · 1700 · [CF](https://codeforces.com/problemset/problem/1579/E2)
 - [ ] 50. [1987D · World is Mine](https://vjudge.net/problem/CodeForces-1987D) · 1800 · [CF](https://codeforces.com/problemset/problem/1987/D)
-- [ ] 51. [1957C · How Does the Rook Move?](https://vjudge.net/problem/CodeForces-1957C) · 1600 · [CF](https://codeforces.com/problemset/problem/1957/C)
+- [同题](../题单.md#q-cf1957c) 51. [1957C · How Does the Rook Move?](https://vjudge.net/problem/CodeForces-1957C) · 1600 · [CF](https://codeforces.com/problemset/problem/1957/C)
 - [ ] 52. [2048D · Kevin and Competition Memories](https://vjudge.net/problem/CodeForces-2048D) · 1600 · [CF](https://codeforces.com/problemset/problem/2048/D)
-- [ ] 53. [1954D · Colored Balls](https://vjudge.net/problem/CodeForces-1954D) · 1800 · [CF](https://codeforces.com/problemset/problem/1954/D)
+- [同题](../题单.md#q-cf1954d) 53. [1954D · Colored Balls](https://vjudge.net/problem/CodeForces-1954D) · 1800 · [CF](https://codeforces.com/problemset/problem/1954/D)
 - [ ] 54. [1689C · Infected Tree](https://vjudge.net/problem/CodeForces-1689C) · 1600 · [CF](https://codeforces.com/problemset/problem/1689/C)
 - [ ] 55. [1994C · Hungry Games](https://vjudge.net/problem/CodeForces-1994C) · 1600 · [CF](https://codeforces.com/problemset/problem/1994/C)
 - [ ] 56. [1635D · Infinite Set](https://vjudge.net/problem/CodeForces-1635D) · 1800 · [CF](https://codeforces.com/problemset/problem/1635/D)
 - [ ] 57. [1475D · Cleaning the Phone](https://vjudge.net/problem/CodeForces-1475D) · 1800 · [CF](https://codeforces.com/problemset/problem/1475/D)
-- [ ] 58. [2023B · Skipping](https://vjudge.net/problem/CodeForces-2023B) · 1700 · [CF](https://codeforces.com/problemset/problem/2023/B)
+- [同题](../题单.md#q-cf2023b) 58. [2023B · Skipping](https://vjudge.net/problem/CodeForces-2023B) · 1700 · [CF](https://codeforces.com/problemset/problem/2023/B)
 - [ ] 59. [1400B · RPG Protagonist](https://vjudge.net/problem/CodeForces-1400B) · 1700 · [CF](https://codeforces.com/problemset/problem/1400/B)
 - [ ] 60. [543A · Writing Code](https://vjudge.net/problem/CodeForces-543A) · 1800 · [CF](https://codeforces.com/problemset/problem/543/A)
 - [ ] 61. [2091F · Igor and Mountain](https://vjudge.net/problem/CodeForces-2091F) · 1800 · [CF](https://codeforces.com/problemset/problem/2091/F)
 - [ ] 62. [1684D · Traps](https://vjudge.net/problem/CodeForces-1684D) · 1700 · [CF](https://codeforces.com/problemset/problem/1684/D)
-- [ ] 63. [442B · Andrey and Problem](https://vjudge.net/problem/CodeForces-442B) · 1800 · [CF](https://codeforces.com/problemset/problem/442/B)
+- [同题](../题单.md#q-cf442b) 63. [442B · Andrey and Problem](https://vjudge.net/problem/CodeForces-442B) · 1800 · [CF](https://codeforces.com/problemset/problem/442/B)
 - [ ] 64. [1283E · New Year Parties](https://vjudge.net/problem/CodeForces-1283E) · 1800 · [CF](https://codeforces.com/problemset/problem/1283/E)
 - [ ] 65. [431C · k-Tree](https://vjudge.net/problem/CodeForces-431C) · 1600 · [CF](https://codeforces.com/problemset/problem/431/C)
-- [ ] 66. [148D · Bag of mice](https://vjudge.net/problem/CodeForces-148D) · 1800 · [CF](https://codeforces.com/problemset/problem/148/D)
+- [同题](../题单.md#q-cf148d) 66. [148D · Bag of mice](https://vjudge.net/problem/CodeForces-148D) · 1800 · [CF](https://codeforces.com/problemset/problem/148/D)
 - [ ] 67. [1373D · Maximum Sum on Even Positions](https://vjudge.net/problem/CodeForces-1373D) · 1600 · [CF](https://codeforces.com/problemset/problem/1373/D)
 - [ ] 68. [1734D · Slime Escape](https://vjudge.net/problem/CodeForces-1734D) · 1800 · [CF](https://codeforces.com/problemset/problem/1734/D)
 - [ ] 69. [1430D · String Deletion](https://vjudge.net/problem/CodeForces-1430D) · 1700 · [CF](https://codeforces.com/problemset/problem/1430/D)
 - [ ] 70. [1288C · Two Arrays](https://vjudge.net/problem/CodeForces-1288C) · 1600 · [CF](https://codeforces.com/problemset/problem/1288/C)
 - [ ] 71. [1661C · Water the Trees](https://vjudge.net/problem/CodeForces-1661C) · 1700 · [CF](https://codeforces.com/problemset/problem/1661/C)
 - [ ] 72. [1995C · Squaring](https://vjudge.net/problem/CodeForces-1995C) · 1800 · [CF](https://codeforces.com/problemset/problem/1995/C)
-- [ ] 73. [2081A · Math Division](https://vjudge.net/problem/CodeForces-2081A) · 1800 · [CF](https://codeforces.com/problemset/problem/2081/A)
+- [同题](../题单.md#q-cf2081a) 73. [2081A · Math Division](https://vjudge.net/problem/CodeForces-2081A) · 1800 · [CF](https://codeforces.com/problemset/problem/2081/A)
 - [ ] 74. [1969C · Minimizing the Sum](https://vjudge.net/problem/CodeForces-1969C) · 1700 · [CF](https://codeforces.com/problemset/problem/1969/C)
 - [ ] 75. [1941E · Rudolf and k Bridges](https://vjudge.net/problem/CodeForces-1941E) · 1600 · [CF](https://codeforces.com/problemset/problem/1941/E)
 
 ## 提高选练（1900–2100，25 题）
 
-- [ ] 76. [1799D2 · Hot Start Up (hard version)](https://vjudge.net/problem/CodeForces-1799D2) · 2100 · [CF](https://codeforces.com/problemset/problem/1799/D2)
-- [ ] 77. [1183H · Subsequences (hard version)](https://vjudge.net/problem/CodeForces-1183H) · 1900 · [CF](https://codeforces.com/problemset/problem/1183/H)
-- [ ] 78. [1154F · Shovels Shop](https://vjudge.net/problem/CodeForces-1154F) · 2100 · [CF](https://codeforces.com/problemset/problem/1154/F)
+- [同题](../题单.md#q-cf1799d2) 76. [1799D2 · Hot Start Up (hard version)](https://vjudge.net/problem/CodeForces-1799D2) · 2100 · [CF](https://codeforces.com/problemset/problem/1799/D2)
+- [同题](../题单.md#q-cf1183h) 77. [1183H · Subsequences (hard version)](https://vjudge.net/problem/CodeForces-1183H) · 1900 · [CF](https://codeforces.com/problemset/problem/1183/H)
+- [同题](../题单.md#q-cf1154f) 78. [1154F · Shovels Shop](https://vjudge.net/problem/CodeForces-1154F) · 2100 · [CF](https://codeforces.com/problemset/problem/1154/F)
 - [ ] 79. [1216F · Wi-Fi](https://vjudge.net/problem/CodeForces-1216F) · 2100 · [CF](https://codeforces.com/problemset/problem/1216/F)
-- [ ] 80. [1029E · Tree with Small Distances](https://vjudge.net/problem/CodeForces-1029E) · 2100 · [CF](https://codeforces.com/problemset/problem/1029/E)
-- [ ] 81. [1260D · A Game with Traps](https://vjudge.net/problem/CodeForces-1260D) · 1900 · [CF](https://codeforces.com/problemset/problem/1260/D)
-- [ ] 82. [1036C · Classy Numbers](https://vjudge.net/problem/CodeForces-1036C) · 1900 · [CF](https://codeforces.com/problemset/problem/1036/C)
-- [ ] 83. [1729G · Cut Substrings](https://vjudge.net/problem/CodeForces-1729G) · 2100 · [CF](https://codeforces.com/problemset/problem/1729/G)
+- [同题](../题单.md#q-cf1029e) 80. [1029E · Tree with Small Distances](https://vjudge.net/problem/CodeForces-1029E) · 2100 · [CF](https://codeforces.com/problemset/problem/1029/E)
+- [同题](../题单.md#q-cf1260d) 81. [1260D · A Game with Traps](https://vjudge.net/problem/CodeForces-1260D) · 1900 · [CF](https://codeforces.com/problemset/problem/1260/D)
+- [同题](../题单.md#q-cf1036c) 82. [1036C · Classy Numbers](https://vjudge.net/problem/CodeForces-1036C) · 1900 · [CF](https://codeforces.com/problemset/problem/1036/C)
+- [同题](../题单.md#q-cf1729g) 83. [1729G · Cut Substrings](https://vjudge.net/problem/CodeForces-1729G) · 2100 · [CF](https://codeforces.com/problemset/problem/1729/G)
 - [ ] 84. [1342D · Multiple Testcases](https://vjudge.net/problem/CodeForces-1342D) · 1900 · [CF](https://codeforces.com/problemset/problem/1342/D)
-- [ ] 85. [1974G · Money Buys Less Happiness Now](https://vjudge.net/problem/CodeForces-1974G) · 2000 · [CF](https://codeforces.com/problemset/problem/1974/G)
+- [同题](../题单.md#q-cf1974g) 85. [1974G · Money Buys Less Happiness Now](https://vjudge.net/problem/CodeForces-1974G) · 2000 · [CF](https://codeforces.com/problemset/problem/1974/G)
 - [ ] 86. [1066F · Yet another 2D Walking](https://vjudge.net/problem/CodeForces-1066F) · 2100 · [CF](https://codeforces.com/problemset/problem/1066/F)
-- [ ] 87. [803D · Magazine Ad](https://vjudge.net/problem/CodeForces-803D) · 1900 · [CF](https://codeforces.com/problemset/problem/803/D)
-- [ ] 88. [2117G · Omg Graph](https://vjudge.net/problem/CodeForces-2117G) · 1900 · [CF](https://codeforces.com/problemset/problem/2117/G)
+- [同题](../题单.md#q-cf803d) 87. [803D · Magazine Ad](https://vjudge.net/problem/CodeForces-803D) · 1900 · [CF](https://codeforces.com/problemset/problem/803/D)
+- [同题](../题单.md#q-cf2117g) 88. [2117G · Omg Graph](https://vjudge.net/problem/CodeForces-2117G) · 1900 · [CF](https://codeforces.com/problemset/problem/2117/G)
 - [ ] 89. [577B · Modulo Sum](https://vjudge.net/problem/CodeForces-577B) · 1900 · [CF](https://codeforces.com/problemset/problem/577/B)
 - [ ] 90. [837D · Round Subset](https://vjudge.net/problem/CodeForces-837D) · 2100 · [CF](https://codeforces.com/problemset/problem/837/D)
-- [ ] 91. [2093G · Shorten the Array](https://vjudge.net/problem/CodeForces-2093G) · 1900 · [CF](https://codeforces.com/problemset/problem/2093/G)
+- [同题](../题单.md#q-cf2093g) 91. [2093G · Shorten the Array](https://vjudge.net/problem/CodeForces-2093G) · 1900 · [CF](https://codeforces.com/problemset/problem/2093/G)
 - [ ] 92. [1353E · K-periodic Garland](https://vjudge.net/problem/CodeForces-1353E) · 1900 · [CF](https://codeforces.com/problemset/problem/1353/E)
 - [ ] 93. [1913D · Array Collapse](https://vjudge.net/problem/CodeForces-1913D) · 2100 · [CF](https://codeforces.com/problemset/problem/1913/D)
-- [ ] 94. [1624G · MinOr Tree](https://vjudge.net/problem/CodeForces-1624G) · 1900 · [CF](https://codeforces.com/problemset/problem/1624/G)
+- [同题](../题单.md#q-cf1624g) 94. [1624G · MinOr Tree](https://vjudge.net/problem/CodeForces-1624G) · 1900 · [CF](https://codeforces.com/problemset/problem/1624/G)
 - [ ] 95. [1467C · Three Bags](https://vjudge.net/problem/CodeForces-1467C) · 1900 · [CF](https://codeforces.com/problemset/problem/1467/C)
-- [ ] 96. [1133F2 · Spanning Tree with One Fixed Degree](https://vjudge.net/problem/CodeForces-1133F2) · 1900 · [CF](https://codeforces.com/problemset/problem/1133/F2)
-- [ ] 97. [455B · A Lot of Games](https://vjudge.net/problem/CodeForces-455B) · 1900 · [CF](https://codeforces.com/problemset/problem/455/B)
-- [ ] 98. [1794D · Counting Factorizations](https://vjudge.net/problem/CodeForces-1794D) · 1900 · [CF](https://codeforces.com/problemset/problem/1794/D)
-- [ ] 99. [1092F · Tree with Maximum Cost](https://vjudge.net/problem/CodeForces-1092F) · 1900 · [CF](https://codeforces.com/problemset/problem/1092/F)
-- [ ] 100. [540D · Bad Luck Island](https://vjudge.net/problem/CodeForces-540D) · 1900 · [CF](https://codeforces.com/problemset/problem/540/D)
+- [同题](../题单.md#q-cf1133f2) 96. [1133F2 · Spanning Tree with One Fixed Degree](https://vjudge.net/problem/CodeForces-1133F2) · 1900 · [CF](https://codeforces.com/problemset/problem/1133/F2)
+- [同题](../题单.md#q-cf455b) 97. [455B · A Lot of Games](https://vjudge.net/problem/CodeForces-455B) · 1900 · [CF](https://codeforces.com/problemset/problem/455/B)
+- [同题](../题单.md#q-cf1794d) 98. [1794D · Counting Factorizations](https://vjudge.net/problem/CodeForces-1794D) · 1900 · [CF](https://codeforces.com/problemset/problem/1794/D)
+- [同题](../题单.md#q-cf1092f) 99. [1092F · Tree with Maximum Cost](https://vjudge.net/problem/CodeForces-1092F) · 1900 · [CF](https://codeforces.com/problemset/problem/1092/F)
+- [同题](../题单.md#q-cf540d) 100. [540D · Bad Luck Island](https://vjudge.net/problem/CodeForces-540D) · 1900 · [CF](https://codeforces.com/problemset/problem/540/D)
 
 ## 做完再看
 
@@ -236,4 +240,347 @@
 ## 群组与数据结构专题
 
 - [Codeforces 群组全目录](<Codeforces 群组 5YbeUSYxuA 题单.md>)收录 19 场、442 个组内题目条目，包含线段树、懒标记、树状数组和并查集专场。
-- [罗勇军《算法竞赛》数据结构专题](数据结构专题题单.md)适合和混练题穿插做。
+- [罗勇军《算法竞赛》数据结构专题](数据结构.md#数据结构专题)适合和混练题穿插做。
+
+---
+
+## 贪心与构造
+
+整理日期：2026-11-04。目标：练习观察、找反例、证明贪心与设计构造；以 1200～1600 分为主，少量 1700 分选做。
+
+源码目录：[AcWaitd/Thinking](../../AcWaitd/Thinking/)。已在比赛或专题目录做过的题直接链接原源码，不重复复制。
+
+### 现成题单：推荐 CP-31
+
+[CP-31 Sheet（TLE Eliminators）](https://www.tle-eliminators.com/cp-sheet)｜[作者在 Codeforces 的介绍](https://codeforces.com/blog/entry/139079?locale=en)
+
+作者介绍：覆盖 800～1900 分，每个难度选 31 题，按难度而非知识点分组，强调可复用的思路。它是综合题单，适合作为长期题库；想集中练贪心、构造，可以先做下面的自选序列。
+
+**下面 20+5 题是另行筛选的练习顺序，不代表 CP-31 的原始顺序或收录范围。**顺序是训练建议；题名、评分与标签已对照 [CF 官方题库 API](https://codeforces.com/api/problemset.problems) 的 2026-11-03 快照核对，评分以后可能变化。
+
+### 第一轮：20 道主练题
+
+按难度递进，同一难度内混合贪心与构造。先不看标签和题解，各题不写解法提示。第 20 题会用到堆，属于少量基础数据结构辅助的贪心。
+
+#### 起步：1200
+
+##### 1. [1537C · Challenging Cliffs](https://codeforces.com/problemset/problem/1537/C)
+
+难度：1200｜完成记录：—借助ai找到反例
+
+**笔记：**
+
+<br>
+
+先排序，找一对最近点，放在两端，且不改变其余顺序。
+
+但是对于 1 2 3 4 5，应该选择最右边，此时5还能提供一次上升，4， 1 ，2 ， 3， 5；
+
+**反例：**
+
+**找到差值最小的一对放在首尾，这一步对了；中间直接从小到大输出，会损失上升次数。**
+
+反例：
+
+```
+1
+4
+1 4 5 9
+```
+
+你的代码输出：
+
+```
+4 1 9 5
+```
+
+首尾差为 `1`，但相邻满足“前一个 ≤ 后一个”的只有 `1 → 9`，共 **1 次**。
+
+换成：
+
+```
+4 9 1 5
+```
+
+首尾差仍为 `1`，满足条件的有 `4 → 9`、`1 → 5`，共 **2 次**。
+
+原因是你的输出可能在两处下降：
+
+```
+首元素 → 最小值
+最大值 → 尾元素
+```
+
+**最终**
+
+- 排序，找最近对 (k-1,k);
+- $[k-1,k+2….n][1…k-2,k]$;尽可能保证上升
+
+[代码](D:\c\code\yy\AcWaitd\Thinking\C_Challenging_Cliffs.cpp)
+
+##### 2. [1355B · Young Explorers](https://codeforces.com/problemset/problem/1355/B)
+
+难度：1200｜完成记录：—独立ac，超时排除原因
+
+**笔记：**
+
+<br>
+
+每个人有一个阈值，大于等于才可分为一组，让小的尽可能先在一起，多的分给剩下的。
+
+tle原因memset清空，O(N),改为只清空已经用的。
+
+##### 3. [1497C1 · k-LCM (easy version)](https://codeforces.com/problemset/problem/1497/C1)
+
+难度：1200｜完成记录：—
+
+**笔记：**
+
+<br>如图可以看出，分奇偶讨论，n/2也分奇偶
+
+![image-20261105172057229](../Problemset/assets/image-20261105172057229.png)
+
+![image-20261105172112444](../Problemset/assets/image-20261105172112444.png)
+
+##### 4. [1512D · Corrupted Array](https://codeforces.com/problemset/problem/1512/D)
+
+难度：1200｜完成记录：—ai排查
+
+**笔记：**
+
+<br>
+
+```cpp
+ rep(i,1,n+1)
+
+​    {
+
+​      if(a[i] == f)
+
+​      {
+
+​        fg = 1;//找到了
+
+​        f = i;//必须退出，否则修改后可能被再次多删
+
+​        break;
+
+​      }
+
+​    }
+```
+
+![image-20261105172505224](../Problemset/assets/image-20261105172505224.png)
+
+##### 5. [1559C · Mocha and Hiking](https://codeforces.com/problemset/problem/1559/C)
+
+难度：1200｜完成记录：—ai辅助找
+
+**笔记：**
+
+<br>
+
+> [!CAUTION]
+>
+> n+1,可以在开头，末尾以及中间(存在01)，漏掉了开头！！！！
+>
+
+#### 建立证明意识：1300
+
+##### 6. [1367C · Social Distance](https://codeforces.com/problemset/problem/1367/C)
+
+难度：1300｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 7. [1607D · Blue-Red Permutation](https://codeforces.com/problemset/problem/1607/D)
+
+难度：1300｜完成记录：—
+
+**笔记：**
+
+<br>
+
+**蓝色前缀**：处理到第 `l` 个蓝色数时，需要 `x >= l`，否则它们无法占满前面的不同位置。
+
+**红色后缀**：还有 `cnt[i]` 个红色数不小于当前 `x`，可用位置只有 `n-x+1` 个，因此需要 `n-x+1 >= cnt[i]`。
+
+需要特殊处理小于0和大于n
+
+> [!WARNING]
+>
+> 提前输出返回需要return
+
+##### 8. [1753A1 · Make Nonzero Sum (easy version)](https://codeforces.com/problemset/problem/1753/A1)
+
+难度：1300｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 9. [1768C · Elemental Decompress](https://codeforces.com/problemset/problem/1768/C)
+
+难度：1300｜完成记录：—
+
+**笔记：**
+
+<br>
+
+
+#### 主练区：1400
+
+##### 10. [1506D · Epic Transformation](https://codeforces.com/problemset/problem/1506/D)
+
+难度：1400｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 11. [1380C · Create The Teams](https://codeforces.com/problemset/problem/1380/C)
+
+难度：1400｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 12. [1691C · Sum of Substrings](https://codeforces.com/problemset/problem/1691/C)
+
+难度：1400｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 13. [1515C · Phoenix and Towers](https://codeforces.com/problemset/problem/1515/C)
+
+难度：1400｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 14. [1628A · Meximum Array](https://codeforces.com/problemset/problem/1628/A)
+
+难度：1400｜完成记录：—
+
+**笔记：**
+
+<br>
+
+
+#### 加强：1500～1600
+
+##### 15. [1368B · Codeforces Subsequences](https://codeforces.com/problemset/problem/1368/B)
+
+难度：1500｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 16. [1630A · And Matching](https://codeforces.com/problemset/problem/1630/A)
+
+难度：1500｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 17. [1622C · Set or Decrease](https://codeforces.com/problemset/problem/1622/C)
+
+难度：1600｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 18. [1481C · Fence Painting](https://codeforces.com/problemset/problem/1481/C)
+
+难度：1600｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 19. [1798D · Shocking Arrangement](https://codeforces.com/problemset/problem/1798/D)
+
+难度：1600｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 20. [1526C2 · Potions (Hard Version)](https://codeforces.com/problemset/problem/1526/C2)
+
+难度：1600｜完成记录：—
+
+**笔记：**
+
+<br>
+
+
+### 第二轮：5 道选做题
+
+主练题能较稳定独立完成后再做。树题需要会遍历，字符串题需要能处理字典序与字符计数。
+
+#### [1627C · Not Assigning](https://codeforces.com/problemset/problem/1627/C)
+
+难度：1400｜备注：树上构造｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### [1530D · Secret Santa](https://codeforces.com/problemset/problem/1530/D)
+
+难度：1600｜备注：排列构造｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### [1707A · Doremy's IQ](https://codeforces.com/problemset/problem/1707/A)
+
+难度：1600｜备注：贪心与构造综合｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### [1474C · Array Destruction](https://codeforces.com/problemset/problem/1474/C)
+
+难度：1700｜备注：进阶｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### [1799C · Double Lexicographically Minimum](https://codeforces.com/problemset/problem/1799/C)
+
+难度：1700｜备注：字符串贪心｜完成记录：—
+
+**笔记：**
+
+<br>
+
+
+### 怎么使用
+
+- 先从前 6 题开始，不必一次给整份题单排日期。如果其中多数能独立完成，再继续向 1400 推进；若连续依赖提示，先回做卡住的题。
+- 每题先独立思考约 30～45 分钟；有进展可以继续。卡住时只看一个提示，自己补证明和实现，暂不直接读完整代码。
+- 写代码前说清楚：为什么这个选择不会吃亏？或者为什么构造必然合法、不会超过操作上限？找不出证明时先试小反例。
+- 比赛或 VP 当天可以用补题、复盘替代本题单，不额外堆任务。
+
+完成记录只记一行：`独立 AC / 提示后 AC / 题解后 AC`；隔几天重写通过再补 `闭卷回做通过`。看懂题解不等于独立掌握。当前所有条目均未填完成状态，也未查询线上账号；若以前做过，可以直接跳过或作为回做题。
+
+### 后续补充入口
+
+- [CF 贪心题，1200～1600](https://codeforces.com/problemset?tags=greedy%2C1200-1600)
+- [CF 构造题，1200～1600](https://codeforces.com/problemset?tags=constructive%20algorithms%2C1200-1600)
+
+两个分类入口分开筛选，避免只看到同时带有两个标签的题。做完这一轮后，根据独立完成情况与主要错因再补下一批。

@@ -1,4 +1,6 @@
-# DP 每日训练题单：建模与拓展
+# DP 训练 · 每日盲做与综合选题
+
+[题单总览](../题单.md) · [跳到综合选题](#综合选题)
 
 更新：2026-11-15。按“不要太简单，要拓展思路和视野”调整为 **9 道主线题，每题两个训练时段，另有 3 次复习**。目标是学会设计状态、证明结构、优化转移，并把 DP 与其他知识结合。
 
@@ -58,7 +60,7 @@ H 题在 2–3 天后安排 15–20 分钟闭卷重建，替换当天一部分�
 
 从 [原 CF 周计划](../计划/CF训练计划_2026-11-13至19.md) 的专题、盲练或复做时段拿出当天 DP 时间，替换原表 E/F 的安排；每日总预算仍以 4 小时为基准。比赛/VP 当天只做 15–20 分钟旧题复习，放在原复盘时段，新题顺延；因此 21 个训练日可以超过三个自然周。
 
-原先 C/D/E/F 等基础题留在 [综合 DP 题库](动态规划综合训练题单.md)，遇到具体基础缺口时再取对应题补。源码沿用 [AcWaitd/DP](../../AcWaitd/DP/)；[左程云题单](动态规划66-88题单.md) 的历史进度单独保留。
+原先 C/D/E/F 等基础题留在 [综合 DP 题库](#综合选题)，遇到具体基础缺口时再取对应题补。源码沿用 [AcWaitd/DP](../../AcWaitd/DP/)；[左程云题单](动态规划66-88题单.md) 的历史进度单独保留。
 
 ## 替换或下一轮
 
@@ -188,3 +190,323 @@ Q 若卡在工具实现，可针对性补树状数组或线段树的范围最大
 - 数位与数学条件：E10 → E24 → E29；练习把数字的性质变成有限状态。
 
 </details>
+
+---
+
+## 综合选题
+
+整理日期：2026-11-04。适用阶段：已经系统学过 DP，希望检验独立建模能力，并补齐不同方向的实践。
+
+以 [AtCoder Educational DP Contest](https://atcoder.jp/contests/dp/tasks) 的 26 道题为主线，补充 CSES 的数位、轮廓线题和两道 CF 转移优化题，共 **30 道：4 道热身、20 道主练、6 道进阶选做**。题目分组与练习顺序是本题单的训练建议，不代表官方难度分级，也不把 AtCoder 字母顺序当作严格难度顺序。
+
+你目前 CF 约 1200 分，可以直接从主练开始；进阶选做留给后续，不作为开始训练的门槛。学过某个模型后仍可能需要提示，重点检查是否能自己定义状态、解释转移和处理边界。
+
+### 怎么练
+
+- **基础查漏顺序**：C → D → E → F → G → N → P → I。当前每日主线见上方“建模与拓展”题单，这批仅在发现对应缺口时选用；已独立熟练的可以跳过。
+- 接着补 M、L、O、S、Counting Numbers，再练 X、V、U、J、T、Q、Counting Tilings；后半部分有些题明显更难，不要求一遍独立完成。
+- 独立思考约 30～45 分钟；卡住时先要一个提示，再继续推导。每题至少说清状态含义、转移依据、初值、答案位置和复杂度。
+- 分类练完后，间隔几天打乱顺序回做，或混入 CP-31，检验能否自己识别 DP。比赛、VP 当天用补题和复盘替代额外训练。
+- 完成记录只填 `独立 AC / 提示后 AC / 题解后 AC`，回做后再记 `闭卷回做通过`。笔记写一句关键收获即可，典型错题再展开。
+
+**所有完成记录暂留空**，未查询线上账号；本地有同类代码不代表已经做过本题。本题单不附状态方程、转移公式或题解。
+
+### 覆盖与归档
+
+| 方向 | 对应题目 |
+| --- | --- |
+| 线性、序列、方案恢复 | C、F |
+| 背包、排序与 DP | D、E、M、X |
+| DAG | G |
+| 区间、博弈 | N、L；热身 K |
+| 树形、换根 | P、V |
+| 集合状压、子集划分 | O、U |
+| 数位 | S、Counting Numbers |
+| 概率、期望 | I、J |
+| 排列计数 | T |
+| 数据结构辅助 | Q；选做 W |
+| 轮廓线 | Counting Tilings |
+| 矩阵、单调队列、斜率、分治优化 | 选做 R、CF1077F2、Z、CF868F |
+| 组合计数与 DP | 选做 Y |
+
+源码优先放在 [AcWaitd/DP](../../AcWaitd/DP/) 对应专题目录，沿用现有 `linear_dp`、`knapsack_dp`、`interval_dp`、`tree_dp`、`dp_optimization`；其他方向可做题时再建目录。不重复复制已经存在的源码。文件名建议 `AT_DP_C_Vacation.cpp`、`CSES_2220_Counting_Numbers.cpp`。先在最终目录创建源码，再导入 CPH 测试。
+
+这份是独立训练题单；原 [动态规划 66–88 题单](动态规划66-88题单.md) 和 [动态规划笔记](../动态规划.md) 保留，既有记录不改。
+
+### 一、热身：已熟练就跳过
+
+##### 1. [AT DP A · Frog 1](https://atcoder.jp/contests/dp/tasks/dp_a)
+
+训练方向：基础递推｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 2. [AT DP B · Frog 2](https://atcoder.jp/contests/dp/tasks/dp_b)
+
+训练方向：基础递推｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 3. [AT DP H · Grid 1](https://atcoder.jp/contests/dp/tasks/dp_h)
+
+训练方向：网格计数｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 4. [AT DP K · Stones](https://atcoder.jp/contests/dp/tasks/dp_k)
+
+训练方向：博弈状态｜完成记录：—
+
+**笔记：**
+
+<br>
+
+### 二、主练：20 道
+
+#### 线性与序列
+
+##### 5. [AT DP C · Vacation](https://atcoder.jp/contests/dp/tasks/dp_c)
+
+训练方向：有限状态｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 6. [AT DP F · LCS](https://atcoder.jp/contests/dp/tasks/dp_f)
+
+训练方向：双序列与方案恢复｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 背包与排序结合
+
+##### 7. [AT DP D · Knapsack 1](https://atcoder.jp/contests/dp/tasks/dp_d)
+
+训练方向：容量维度｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 8. [AT DP E · Knapsack 2](https://atcoder.jp/contests/dp/tasks/dp_e)
+
+训练方向：价值维度｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 9. [AT DP M · Candies](https://atcoder.jp/contests/dp/tasks/dp_m)
+
+训练方向：有数量限制的计数｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 10. [AT DP X · Tower](https://atcoder.jp/contests/dp/tasks/dp_x)
+
+训练方向：排序与 DP 结合｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### DAG
+
+##### 11. [AT DP G · Longest Path](https://atcoder.jp/contests/dp/tasks/dp_g)
+
+训练方向：图上依赖｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 区间与博弈
+
+##### 12. [AT DP N · Slimes](https://atcoder.jp/contests/dp/tasks/dp_n)
+
+训练方向：区间合并｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 13. [AT DP L · Deque](https://atcoder.jp/contests/dp/tasks/dp_l)
+
+训练方向：双方最优决策｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 树形与换根
+
+##### 14. [AT DP P · Independent Set](https://atcoder.jp/contests/dp/tasks/dp_p)
+
+训练方向：树上计数｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 15. [AT DP V · Subtree](https://atcoder.jp/contests/dp/tasks/dp_v)
+
+训练方向：每个根的答案｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 状压
+
+##### 16. [AT DP O · Matching](https://atcoder.jp/contests/dp/tasks/dp_o)
+
+训练方向：集合与匹配计数｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 17. [AT DP U · Grouping](https://atcoder.jp/contests/dp/tasks/dp_u)
+
+训练方向：集合划分｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 数位
+
+##### 18. [AT DP S · Digit Sum](https://atcoder.jp/contests/dp/tasks/dp_s)
+
+训练方向：大整数范围计数｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 19. [CSES 2220 · Counting Numbers](https://cses.fi/problemset/task/2220)
+
+训练方向：相邻数位限制｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 概率与期望
+
+##### 20. [AT DP I · Coins](https://atcoder.jp/contests/dp/tasks/dp_i)
+
+训练方向：概率分布｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 21. [AT DP J · Sushi](https://atcoder.jp/contests/dp/tasks/dp_j)
+
+训练方向：随机过程期望｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 排列计数
+
+##### 22. [AT DP T · Permutation](https://atcoder.jp/contests/dp/tasks/dp_t)
+
+训练方向：顺序约束计数｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 数据结构辅助
+
+##### 23. [AT DP Q · Flowers](https://atcoder.jp/contests/dp/tasks/dp_q)
+
+训练方向：带权序列｜完成记录：—
+
+**笔记：**
+
+<br>
+
+#### 轮廓线
+
+##### 24. [CSES 2181 · Counting Tilings](https://cses.fi/problemset/task/2181)
+
+训练方向：网格覆盖状态｜完成记录：—
+
+**笔记：**
+
+<br>
+
+### 三、进阶选做：6 道
+
+需要对应数学、数据结构或优化方法基础。先独立建立朴素 DP，再研究优化；可以挑方向练，不必连续做完。
+
+##### 25. [AT DP R · Walk](https://atcoder.jp/contests/dp/tasks/dp_r)
+
+训练方向：矩阵加速｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 26. [AT DP W · Intervals](https://atcoder.jp/contests/dp/tasks/dp_w)
+
+训练方向：线段树优化｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 27. [AT DP Y · Grid 2](https://atcoder.jp/contests/dp/tasks/dp_y)
+
+训练方向：组合计数与 DP｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 28. [AT DP Z · Frog 3](https://atcoder.jp/contests/dp/tasks/dp_z)
+
+训练方向：斜率优化｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 29. [CF 1077F2 · Pictures with Kittens (hard version)](https://codeforces.com/problemset/problem/1077/F2)
+
+训练方向：单调队列优化｜完成记录：—
+
+**笔记：**
+
+<br>
+
+##### 30. [CF 868F · Yet Another Minimization Problem](https://codeforces.com/problemset/problem/868/F)
+
+训练方向：分治优化｜完成记录：—
+
+**笔记：**
+
+<br>
+
+### 来源与使用边界
+
+- [AtCoder 原始题表](https://atcoder.jp/contests/dp/tasks)：题名、编号与链接已核对。主练与选做分组是训练建议。
+- [CSES Counting Numbers](https://cses.fi/problemset/task/2220)：区间内相邻数位不相同的整数计数。
+- [CSES Counting Tilings](https://cses.fi/problemset/task/2181)：用两种方向的多米诺骨牌覆盖网格。
+- [CF1077F2](https://codeforces.com/problemset/problem/1077/F2?locale=en)、[CF868F](https://codeforces.com/problemset/problem/868/F?locale=en)：转移优化方向的选做题。
+- 以上题目入口于 2026-11-04 核对。不覆盖每一种 DP 变体；自动机 DP、SOS DP、树上背包等可按训练暴露的弱项另补，不必为凑分类一次堆满。

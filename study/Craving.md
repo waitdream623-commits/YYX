@@ -64,6 +64,15 @@ int id = lower_bound(xs.begin(), xs.end(), x) - xs.begin();
   q.pop();
   ```
 
+- 如何实现修改某一位1为零
+
+    ```cpp
+    n&=~(1LL<<i);
+    ```
+
+    
+
+
 
 #### 记录
 
