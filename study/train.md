@@ -102,7 +102,9 @@ https://codeforces.com/problemset/problem/1778/C
 
 ---
 
-### 03 [Leaf Sweetness](https://codeforces.com/gym/106893/problem/D) · 分类讨论、构造性证明
+### 03 
+
+[Leaf Sweetness](https://codeforces.com/gym/106893/problem/D) · 分类讨论、构造性证明
 
 - **初想**：正负数分开做背包，找绝对值之和相等的两个非空子集，但总和可能达到 $O(n^2)$。
 - **突破**：有 0 就单选，有相反数就选一对。排除这两种情况后，原数两两不同，绝对值也两两不同。$n$ 个绝对值都在 $[1,n]$ 内，恰好构成一个排列。
@@ -168,8 +170,7 @@ https://codeforces.com/problemset/problem/1775/C
     n&=~(1LL<<i);
     ```
 
-
-### 0x01
+### H0x01
 
 #### H · [CF1741E Sending a Sequence Over the Network](https://codeforces.com/problemset/problem/1741/E)
 
@@ -179,7 +180,9 @@ https://codeforces.com/problemset/problem/1775/C
   - 左端标记（刷表）：`dp[i+a[i]] |= dp[i-1]`。
   - 右端标记（填表）：`dp[i] |= dp[i-a[i]-1]`。
 
-### 0x02
+###  W0x02
+
+https://codeforces.com/problemset/problem/1730/B
 
 - [ ] code
 
@@ -187,7 +190,7 @@ https://codeforces.com/problemset/problem/1775/C
 
 ---
 
-### 0x03
+### W0x03
 
 https://codeforces.com/problemset/problem/1702/E
 
@@ -201,7 +204,9 @@ https://codeforces.com/problemset/problem/1702/E
 
 
 
-### 0x04 [CF566F Clique in the Divisibility Graph](https://codeforces.com/problemset/problem/566/F) · 值域 DP、枚举倍数
+### H0x04
+
+ [CF566F Clique in the Divisibility Graph](https://codeforces.com/problemset/problem/566/F) · 值域 DP、枚举倍数
 
 - **初想**：把同一个数的倍数分为一组。但 6 和 9 都是 3 的倍数，彼此却不能整除。要找的是组内最长的整除链。
 - **关键观察**：从小到大选，后一个数是前一个数的倍数。由整除的传递性，只检查相邻两个数就能保证两两满足条件。例如 `3 → 6 → 12 → 24` 和 `3 → 6 → 18 → 36`。
@@ -229,3 +234,21 @@ rep(x,1,mx)
 | 转移方向 | 左标记向后刷，右标记从前面填 | 当前值向更大的倍数刷 |
 
 **下次卡在转移时**，把“谁能转移到我”和“我能更新谁”都写出来，再算整轮需要枚举多少次。CF1741E 提醒我，同一道题的两种转移也可以用不同方向。
+
+---
+
+## 12-16
+
+### H0x01
+
+https://codeforces.com/problemset/problem/1660/D
+
+**分析**
+
+- 因为目标范围在-2到2之间，且为整数，达成目的，删掉所有零。和把负数修改为正数，最多只需要删掉一个负数
+- 删哪个，记录代价，前后缀，到达该位置所需代价
+- 可以解决负数问题，那么对于多个零呢
+
+**正解**
+
+- 没发现关键特点，可以分成三部分，以零为分界点
