@@ -5,6 +5,10 @@
             "path": "Thinking"
         },
         {
+            "name": "SCC (Strongly Connected Components)",
+            "path": "Graph_Theory/Strongly_Connected_Components"
+        },
+        {
             "name": "牛客周赛 Round 174",
             "path": "Contest/牛客周赛 Round 174"
         },
