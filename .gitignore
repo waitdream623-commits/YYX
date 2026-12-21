@@ -61,3 +61,12 @@ build/
 *.obj
 *.ilk
 .cph/cache/
+
+# Local coursework, personal notes and temporary files
+*.java
+*.class
+/study/资料/
+/study/日记.md
+/study/Reading.md
+/study/Untitled*.md
+/study/tmp/
