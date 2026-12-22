@@ -70,3 +70,51 @@ build/
 /study/Reading.md
 /study/Untitled*.md
 /study/tmp/
+/study/JavaLabs/
+/study/记录/
+/study/汇编*.md
+/study/离散数学.md
+/study/Discrete mathematics.md
+/study/线性代数.md
+/study/图神经网络.md
+/study/relation-notes-*/
+
+# Local editor settings, judge caches and build output
+.vscode/
+.cph/
+*.prob
+*.code-workspace
+.clangd
+compile_flags.txt
+desktop.ini
+*.dev
+*.layout
+Makefile.win
+*.tmp0
+gmon.out
+__pycache__/
+/AcWaitd/script/
+/Algorithm/4.27/P_1001_A_B_Problem
+/Algorithm/2.5队列与queue/未命名1
+/wait/**/packages/
+/wait/**/packages.config
+
+# Introductory language exercises and games
+/wait/game/
+/wait/9.*/
+/wait/test_*/
+/wait/4.24cppGrammar/
+/wait/操作符*/
+/wait/动态内存管理/
+/wait/乘法表/
+/wait/闰年/
+
+# Local images outside the algorithm notes
+/study/assets/08ff2440f8d06d43caad34f0ebf8efba.jpg
+/study/assets/3b5a7505fb46b3e39747e3709d76c3e0.png
+/study/assets/a9948701cae994be2607dfef8e313707.png
+/study/assets/image-20261030113132853.png
+/study/assets/image-20261030113657705.png
+/study/assets/image-20261115222038586.png
+/study/assets/image-20261122230840507.png
+/study/assets/image-20261122231233657.png

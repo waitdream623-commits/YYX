@@ -15,14 +15,12 @@
 
 ## 记录
 
-- [日记](日记.md#按月跳转)：按月找日期，点击当天即可跳转。
+- [刷题思考记录](train.md)
 - [AGC001–079 复盘目录](Problemset/AGC/README.md)：每场一份笔记，含 A、B、C 进度与官方题解。
 - [比赛复盘与单题记录](Problemset/)：CF、牛客、校赛和单题总结，沿用原目录。
-- [其他记录](记录/README.md)：如阅读随记。
 
 ## 知识笔记
 
 - [招新赛数学与图论速查](../AcWaitd/templates/招新赛数学与图论速查.md)：常用 C++ 板子，以及树直径、LCA 和点／边差分。
 - 算法：[总笔记 Craving](Craving.md) · [动态规划](动态规划.md) · [图论](图论.md)。
-- 课程：[离散数学](<Discrete mathematics.md>) · [线性代数](线性代数.md) · [汇编实验 GCC 与 GDB](<汇编实验 GCC编译与GDB调试.md>)。
 - [源码和模板](../AcWaitd/README.md)。

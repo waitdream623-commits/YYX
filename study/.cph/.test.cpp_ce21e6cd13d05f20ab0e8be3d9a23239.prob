@@ -1,1 +1,0 @@
-{"name":"Local: test","url":"d:\\c\\code\\yy\\study\\test.cpp","tests":[{"id":1792149385113,"input":"5\n-1.00 2.00\n0.00 2.00\n0.50 0.60\n1.00 1.00\n2.00 0.00","output":"(0.50,0.60),(1.00,1.00),miniDist=0.640"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\c\\code\\yy\\study\\test.cpp","group":"local","local":true}
